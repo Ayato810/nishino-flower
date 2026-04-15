@@ -1,0 +1,16 @@
+{
+  "terminals": [
+    {
+      "splitTerminals": [
+        {
+          "name": "server",
+          "commands": ["cd /home/shion/dev/nishino-flower && rails s"]
+        },
+        {
+          "name": "vite",
+          "commands": ["cd /home/shion/dev/nishino-flower && bin/vite dev"]
+        }
+      ]
+    }
+  ]
+}
